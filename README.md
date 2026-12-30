@@ -31,6 +31,8 @@ I'm currently developing my technical skills and looking for my first profession
 - Learn software architecture and database development.
 - Contribute to collaborative projects.
 - Start my professional career as a Software Developer.
+- ## 🚀 Projects
+- **[Subfy](https://subfy-two.vercel.app)**: a subscription manager with login, dashboard and charge notifications (sending is still manual). Built with HTML, CSS, JavaScript and Supabase, deployed on Vercel, with AI assistance.
 
 ## 📫 Connect with me
 
